@@ -1,0 +1,8 @@
+name: sum_of_two_string_TDD
+description: A small package to add two non-negative integer strings (TDD example).
+version: 0.1.0
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dev_dependencies:
+  test: ^1.24.0
